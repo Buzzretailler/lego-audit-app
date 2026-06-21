@@ -1,0 +1,3 @@
+# Dev-only local copy of the audit data — the real data lives in the PRIVATE repo,
+# fetched at runtime via the GitHub API. Never commit it to the public app repo.
+data.json
